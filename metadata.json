@@ -1,0 +1,6 @@
+{
+  "name": "PersonaLab",
+  "description": "Interactive AI Personal Assistant Chatbot studio and step-by-step Gemini API + Streamlit project builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
